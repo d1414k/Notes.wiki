@@ -1,7 +1,9 @@
 ### MVC : Model view controller
 
 Model : DataBase
+
 View : UI
+
 Controller : Server (here we write business logic)
 
      request           request
